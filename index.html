@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>სამყარო 2050 წელს · VII კლასის კომიქსები · Buckswood International School</title>
+  <meta name="description" content="ბაკსვუდის საერთაშორისო სკოლის (საქართველო) VII კლასელების კომიქსები თემაზე „სამყარო 2050 წელს“ — წაიკითხე ონლაინ.">
+  <meta property="og:title" content="სამყარო 2050 წელს — VII კლასის კომიქსების გალერეა">
+  <meta property="og:description" content="ბაკსვუდის საერთაშორისო სკოლის (საქართველო) მოსწავლეების მიერ შექმნილი კომიქსები.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800;900&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="assets/logo.png" alt="Buckswood International School – Tbilisi" width="44" height="50">
+      <span class="brand-text"><strong>Buckswood</strong><span>International School</span><small>თბილისი</small></span>
+    </a>
+    <nav>
+      <a href="#gallery">გალერეა</a>
+      <a href="#about">პროექტის შესახებ</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <img class="hero-logo" src="assets/logo.png" alt="Buckswood International School – Tbilisi" width="140" height="160">
+        <p class="eyebrow">VII კლასი · მოსწავლეების კომიქსები</p>
+        <h1><span class="comic-title">სამყარო</span> <span class="year">2050</span> <span class="in">წელს</span></h1>
+        <p class="lead">როგორი იქნება ჩვენი ქალაქები, სკოლები, პლანეტა და ყოველდღიური ცხოვრება 2050 წელს?
+          VII კლასელებმა 2026 წლის მიწურულს ფანქრები, პიქსელები და ფანტაზია აიღეს და საკუთარი წარმოსახვა კომიქსებში ჩააქსოვეს. ეს ვებგვერდი კი ერთგვარი დროის კაფსულაა. როგორ ფიქრობ, გამართლდება მათი მოლოდინები?</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#gallery">წაიკითხე კომიქსები ↓</a>
+          <span class="count-pill"><b id="total-count">0</b> კომიქსი</span>
+        </div>
+      </div>
+
+      <!-- Futuristic skyline -->
+      <svg class="skyline" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a8f"/><stop offset="1" stop-color="#0d1236"/></linearGradient>
+          <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b2d9e"/><stop offset="1" stop-color="#150a3a"/></linearGradient>
+          <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12a4b8"/><stop offset="1" stop-color="#07182e"/></linearGradient>
+        </defs>
+        <g fill="url(#b2)" opacity=".55">
+          <rect x="30" y="170" width="70" height="150"/><rect x="120" y="120" width="50" height="200"/>
+          <rect x="260" y="150" width="80" height="170"/><rect x="520" y="130" width="60" height="190"/>
+          <rect x="760" y="160" width="90" height="160"/><rect x="1010" y="110" width="55" height="210"/>
+          <rect x="1210" y="150" width="85" height="170"/>
+        </g>
+        <g fill="url(#b1)">
+          <rect x="0" y="210" width="90" height="110"/><rect x="95" y="160" width="60" height="160"/>
+          <path d="M170 320V130l35-40 35 40v190z"/>
+          <rect x="250" y="190" width="70" height="130"/>
+          <path d="M340 320V100h20V40h10v60h20v220z"/>
+          <rect x="420" y="170" width="80" height="150"/>
+          <ellipse cx="610" cy="140" rx="70" ry="14"/><rect x="598" y="140" width="24" height="180"/>
+          <rect x="680" y="200" width="70" height="120"/>
+          <path d="M770 320V120l50-50 50 50v200z"/>
+          <rect x="890" y="180" width="75" height="140"/>
+          <path d="M990 320V90h18V30h8v60h18v230z"/>
+          <rect x="1070" y="170" width="70" height="150"/>
+          <ellipse cx="1225" cy="150" rx="60" ry="12"/><rect x="1215" y="150" width="20" height="170"/>
+          <rect x="1290" y="190" width="150" height="130"/>
+        </g>
+        <g fill="url(#b3)" opacity=".7">
+          <rect x="60" y="250" width="40" height="70"/><rect x="460" y="240" width="55" height="80"/>
+          <rect x="930" y="250" width="45" height="70"/><rect x="1150" y="240" width="60" height="80"/>
+        </g>
+        <g class="windows" fill="#ffe27a">
+          <rect x="185" y="160" width="6" height="8"/><rect x="205" y="190" width="6" height="8"/><rect x="190" y="230" width="6" height="8"/>
+          <rect x="350" y="140" width="6" height="8"/><rect x="368" y="180" width="6" height="8"/><rect x="355" y="230" width="6" height="8"/>
+          <rect x="790" y="160" width="6" height="8"/><rect x="820" y="200" width="6" height="8"/><rect x="800" y="250" width="6" height="8"/>
+          <rect x="1000" y="130" width="6" height="8"/><rect x="1022" y="170" width="6" height="8"/><rect x="1005" y="230" width="6" height="8"/>
+          <rect x="435" y="200" width="6" height="8"/><rect x="470" y="230" width="6" height="8"/>
+          <rect x="905" y="210" width="6" height="8"/><rect x="935" y="240" width="6" height="8"/>
+        </g>
+      </svg>
+
+      <div class="flyer f1" aria-hidden="true">🚀</div>
+      <div class="flyer f2" aria-hidden="true">🛸</div>
+      <div class="flyer f3" aria-hidden="true">🛰️</div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-head">
+        <h2>კომიქსების <span>ბიბლიოთეკა</span></h2>
+        <p>დააჭირე კომიქსს და წაიკითხე აქვე, ან გახსენი ახალ ტაბში.</p>
+      </div>
+
+      <div class="controls">
+        <label class="search">
+          <span class="sr-only">ძებნა მოსწავლის სახელით</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10 2a8 8 0 105.3 14l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z" fill="currentColor"/></svg>
+          <input id="search" type="search" placeholder="მოძებნე მოსწავლის სახელით…" autocomplete="off">
+        </label>
+        <div id="filters" class="filters" role="group" aria-label="კლასის ფილტრი"></div>
+        <button id="shuffle" class="btn ghost" type="button" title="შემთხვევითი კომიქსის არჩევა">🎲 შემთხვევითი კომიქსი</button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>ვერაფერი მოიძებნა. სცადე სხვა სახელი!</p>
+      <div class="more-wrap"><button id="more" class="btn" type="button" hidden>კიდევ ჩატვირთე ↓</button></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="about-card">
+        <h2>პროექტის შესახებ</h2>
+        <p>ამ პროექტში <strong>ბაქსვუდის საერთაშორისო სკოლის (საქართველო)</strong> VII კლასის მოსწავლეებმა საკუთარი კომიქსები შექმნეს თემაზე
+          <em>„სამყარო 2050 წელს“</em>. მათ აირჩიეს თემა, გამოიგონეს პერსონაჟები, დაწერეს ისტორია და ყველაფერი ერთ კომიქსად აქციეს —
+          ამასთან გაიუმჯობესეს შემოქმედებითი, მთხრობელობითი და ციფრული უნარები.</p>
+        <ul class="themes">
+          <li>🌍 კლიმატი და ბუნება</li>
+          <li>🤖 ხელოვნური ინტელექტი და რობოტები</li>
+          <li>🏙️ ჭკვიანი ქალაქები</li>
+          <li>🚗 ტრანსპორტი</li>
+          <li>🧑‍🚀 კოსმოსი</li>
+          <li>🏫 მომავლის სკოლა</li>
+        </ul>
+        <p class="rights"><strong>© უფლებები დაცულია.</strong> თითოეული კომიქსი მისი ავტორი მოსწავლის ინტელექტუალური საკუთრებაა.
+          კომიქსების კოპირება, გავრცელება, შეცვლა ან კომერციული მიზნით გამოყენება ავტორის (არასრულწლოვნის შემთხვევაში — მისი მშობლის/კანონიერი წარმომადგენლის) თანხმობის გარეშე აკრძალულია.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img class="foot-logo" src="assets/logo.png" alt="" width="42" height="48">
+    <p>© <span id="year">2026</span> Buckswood International School, საქართველო · VII კლასი · ყველა უფლება დაცულია.</p>
+    <p class="foot-rights">კომიქსები მოსწავლე-ავტორების ინტელექტუალური საკუთრებაა და მათი გამოყენება ავტორის თანხმობის გარეშე აკრძალულია.</p>
+  </footer>
+
+  <!-- READER MODAL -->
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-bar">
+      <div class="reader-meta">
+        <h3 id="reader-title">კომიქსი</h3>
+        <p id="reader-sub"></p>
+      </div>
+      <div class="reader-actions">
+        <button id="prev" class="icon-btn" type="button" aria-label="წინა კომიქსი">‹</button>
+        <button id="next" class="icon-btn" type="button" aria-label="შემდეგი კომიქსი">›</button>
+        <button id="zoom-out" class="icon-btn zoom" type="button" aria-label="დაპატარავება">−</button>
+        <button id="zoom-in" class="icon-btn zoom" type="button" aria-label="გადიდება">+</button>
+        <a id="open-new" class="btn small" target="_blank" rel="noopener" aria-label="გახსნა ახალ ტაბში"><span class="lbl">გახსნა </span>↗</a>
+        <a id="download" class="btn small" download aria-label="ჩამოტვირთვა"><span class="lbl">ჩამოტვირთვა </span>⭳</a>
+        <button id="close" class="icon-btn close" type="button" aria-label="დახურვა">✕</button>
+      </div>
+    </div>
+    <div class="reader-body">
+      <div id="pages" class="pages" tabindex="0" aria-label="კომიქსის გვერდები"></div>
+      <iframe id="frame" title="კომიქსის PDF" hidden></iframe>
+      <p id="rd-status" class="reader-status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <script src="comics-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
