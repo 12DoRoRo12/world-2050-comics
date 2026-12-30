@@ -386,6 +386,14 @@ window.COMICS = [
   "pages": 16
  },
  {
+  "id": "f3d373c900",
+  "name": "ნატალი კიშინსკი",
+  "file": "comics/natali-kishinski.pdf",
+  "group": "",
+  "thumb": "thumbs/f3d373c900.jpg",
+  "pages": 6
+ },
+ {
   "id": "51861fde82",
   "name": "ნენე ქერაშვილი",
   "file": "comics/nene-kerashvili.pdf",

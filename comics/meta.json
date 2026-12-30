@@ -1,193 +1,196 @@
 {
-  "nene-kerashvili.pdf": {
-    "name": "ნენე ქერაშვილი"
-  },
-  "elene-dzagania.pdf": {
-    "name": "ელენე ძაგანია"
-  },
-  "aleksandre-kunchulia.pdf": {
-    "name": "ალექსანდრე კუნჭულია"
-  },
-  "aleksandra-doborjginidze.pdf": {
-    "name": "ალექსანდრა დობორჯგინიძე"
-  },
-  "aleksandra-maghlaperidze.pdf": {
-    "name": "ალექსანდრა მაღლაფერიძე"
-  },
-  "aleksandre-gogadze.pdf": {
-    "name": "ალექსანდრე გოგაძე"
-  },
-  "aleksandre-kakhiani.pdf": {
-    "name": "ალექსანდრე კახიანი"
-  },
-  "aleksandre-kukuladze.pdf": {
-    "name": "ალექსანდრე კუკულაძე"
-  },
-  "aleksandre-svanidze.pdf": {
-    "name": "ალექსანდრე სვანიძე"
-  },
-  "aleksandre-quparadze.pdf": {
-    "name": "ალექსანდრე ყუფარაძე"
-  },
-  "aleksandre-chavleishvili.pdf": {
-    "name": "ალექსანდრე ჩავლეიშვილი"
-  },
-  "aleksandre-jabidze.pdf": {
-    "name": "ალექსანდრე ჯაბიძე"
-  },
-  "ana-aladashvili.pdf": {
-    "name": "ანა ალადაშვილი"
-  },
-  "ana-vashakidze.pdf": {
-    "name": "ანა ვაშაკიძე"
-  },
-  "anano-lomidze.pdf": {
-    "name": "ანანო ლომიძე"
-  },
-  "anuki-kakovini.pdf": {
-    "name": "ანუკი კაკოვინი"
-  },
-  "gagi-bogveradze.pdf": {
-    "name": "გაგი ბოგვერაძე"
-  },
-  "giorgi-gelashvili.pdf": {
-    "name": "გიორგი გელაშვილი"
-  },
-  "giorgi-kandelaki.pdf": {
-    "name": "გიორგი კანდელაკი"
-  },
-  "giorgi-janjghava.pdf": {
-    "name": "გიორგი ჯანჯღავა"
-  },
-  "damiane-tarkhnishvili.pdf": {
-    "name": "დამიანე თარხნიშვილი"
-  },
-  "deme-quparadze.pdf": {
-    "name": "დემე ყუფარაძე"
-  },
-  "demetre-khanjaliashvili.pdf": {
-    "name": "დემეტრე ხანჯალიაშვილი"
-  },
-  "elena-jikia.pdf": {
-    "name": "ელენა ჯიქია"
-  },
-  "elene-gumberidze.pdf": {
-    "name": "ელენე გუმბერიძე"
-  },
-  "elene-elisashvili.pdf": {
-    "name": "ელენე ელისაშვილი"
-  },
-  "elene-pavliashvili.pdf": {
-    "name": "ელენე პავლიაშვილი"
-  },
-  "elene-japaridze.pdf": {
-    "name": "ელენე ჯაფარიძე"
-  },
-  "vache-kartvelishvili.pdf": {
-    "name": "ვაჩე ქართველიშვილი"
-  },
-  "zura-korokhashvili.pdf": {
-    "name": "ზურა კოროხაშვილი"
-  },
-  "tatuli-chavleishvili.pdf": {
-    "name": "თათული ჩავლეიშვილი"
-  },
-  "tatuli-jambazishvili.pdf": {
-    "name": "თათული ჯამბაზიშვილი"
-  },
-  "tekla-kuchava.pdf": {
-    "name": "თეკლა კუჭავა"
-  },
-  "tilda-turmanidze.pdf": {
-    "name": "თილდა თურმანიძე"
-  },
-  "toma-dalakishvili.pdf": {
-    "name": "თომა დალაქიშვილი"
-  },
-  "ioane-datiashvili.pdf": {
-    "name": "იოანე დათიაშვილი",
-    "title": "არ დააჭირო წითელ ღილაკს"
-  },
-  "kira-khurtsilava.pdf": {
-    "name": "კირა ხურცილავა"
-  },
-  "lasha-kapanadze.pdf": {
-    "name": "ლაშა კაპანაძე"
-  },
-  "liza-bochorishvili.pdf": {
-    "name": "ლიზა ბოჭორიშვილი"
-  },
-  "liza-tsagurishvili.pdf": {
-    "name": "ლიზა ცაგურიშვილი"
-  },
-  "lile-guledani.pdf": {
-    "name": "ლილე გულედანი"
-  },
-  "luka-isakadze.pdf": {
-    "name": "ლუკა ისაკაძე"
-  },
-  "luka-sichinava.pdf": {
-    "name": "ლუკა სიჭინავა"
-  },
-  "luka-jokhadze.pdf": {
-    "name": "ლუკა ჯოხაძე"
-  },
-  "maria-togonidze.pdf": {
-    "name": "მარია ტოგონიძე"
-  },
-  "maria-shulaia.pdf": {
-    "name": "მარია შულაია"
-  },
-  "mariam-tabuashvili.pdf": {
-    "name": "მარიამ თაბუაშვილი"
-  },
-  "mariam-sumbadze.pdf": {
-    "name": "მარიამ სუმბაძე"
-  },
-  "masho-khosruashvili.pdf": {
-    "name": "მაშო ხოსრუაშვილი"
-  },
-  "nika-khutsishvili.pdf": {
-    "name": "ნიკა ხუციშვილი"
-  },
-  "nikoloz-nikuradze.pdf": {
-    "name": "ნიკოლოზ ნიკურაძე"
-  },
-  "nikoloz-pruidze.pdf": {
-    "name": "ნიკოლოზ ფრუიძე"
-  },
-  "nikoloz-quparadze.pdf": {
-    "name": "ნიკოლოზ ყუფარაძე"
-  },
-  "ninia-kirvalidze.pdf": {
-    "name": "ნინია კირვალიძე"
-  },
-  "nino-vashadze.pdf": {
-    "name": "ნინო ვაშაძე",
-    "title": "ტექნიმია"
-  },
-  "rezi-mishveladze.pdf": {
-    "name": "რეზი მიშველაძე"
-  },
-  "sandro-gagnidze.pdf": {
-    "name": "სანდრო გაგნიძე"
-  },
-  "sandro-kuprashvili.pdf": {
-    "name": "სანდრო კუპრაშვილი"
-  },
-  "sandro-usanetashvili.pdf": {
-    "name": "სანდრო უსანეთაშვილი"
-  },
-  "sesili-gogiberidze.pdf": {
-    "name": "სესილი გოგიბერიძე"
-  },
-  "sesili-silagadze.pdf": {
-    "name": "სესილი სილაგაძე"
-  },
-  "sesilia-kikvadze.pdf": {
-    "name": "სესილია კიკვაძე"
-  },
-  "ketevan-popiashvili.pdf": {
-    "name": "ქეთევან პოპიაშვილი"
-  }
+ "nene-kerashvili.pdf": {
+  "name": "ნენე ქერაშვილი"
+ },
+ "elene-dzagania.pdf": {
+  "name": "ელენე ძაგანია"
+ },
+ "aleksandre-kunchulia.pdf": {
+  "name": "ალექსანდრე კუნჭულია"
+ },
+ "aleksandra-doborjginidze.pdf": {
+  "name": "ალექსანდრა დობორჯგინიძე"
+ },
+ "aleksandra-maghlaperidze.pdf": {
+  "name": "ალექსანდრა მაღლაფერიძე"
+ },
+ "aleksandre-gogadze.pdf": {
+  "name": "ალექსანდრე გოგაძე"
+ },
+ "aleksandre-kakhiani.pdf": {
+  "name": "ალექსანდრე კახიანი"
+ },
+ "aleksandre-kukuladze.pdf": {
+  "name": "ალექსანდრე კუკულაძე"
+ },
+ "aleksandre-svanidze.pdf": {
+  "name": "ალექსანდრე სვანიძე"
+ },
+ "aleksandre-quparadze.pdf": {
+  "name": "ალექსანდრე ყუფარაძე"
+ },
+ "aleksandre-chavleishvili.pdf": {
+  "name": "ალექსანდრე ჩავლეიშვილი"
+ },
+ "aleksandre-jabidze.pdf": {
+  "name": "ალექსანდრე ჯაბიძე"
+ },
+ "ana-aladashvili.pdf": {
+  "name": "ანა ალადაშვილი"
+ },
+ "ana-vashakidze.pdf": {
+  "name": "ანა ვაშაკიძე"
+ },
+ "anano-lomidze.pdf": {
+  "name": "ანანო ლომიძე"
+ },
+ "anuki-kakovini.pdf": {
+  "name": "ანუკი კაკოვინი"
+ },
+ "gagi-bogveradze.pdf": {
+  "name": "გაგი ბოგვერაძე"
+ },
+ "giorgi-gelashvili.pdf": {
+  "name": "გიორგი გელაშვილი"
+ },
+ "giorgi-kandelaki.pdf": {
+  "name": "გიორგი კანდელაკი"
+ },
+ "giorgi-janjghava.pdf": {
+  "name": "გიორგი ჯანჯღავა"
+ },
+ "damiane-tarkhnishvili.pdf": {
+  "name": "დამიანე თარხნიშვილი"
+ },
+ "deme-quparadze.pdf": {
+  "name": "დემე ყუფარაძე"
+ },
+ "demetre-khanjaliashvili.pdf": {
+  "name": "დემეტრე ხანჯალიაშვილი"
+ },
+ "elena-jikia.pdf": {
+  "name": "ელენა ჯიქია"
+ },
+ "elene-gumberidze.pdf": {
+  "name": "ელენე გუმბერიძე"
+ },
+ "elene-elisashvili.pdf": {
+  "name": "ელენე ელისაშვილი"
+ },
+ "elene-pavliashvili.pdf": {
+  "name": "ელენე პავლიაშვილი"
+ },
+ "elene-japaridze.pdf": {
+  "name": "ელენე ჯაფარიძე"
+ },
+ "vache-kartvelishvili.pdf": {
+  "name": "ვაჩე ქართველიშვილი"
+ },
+ "zura-korokhashvili.pdf": {
+  "name": "ზურა კოროხაშვილი"
+ },
+ "tatuli-chavleishvili.pdf": {
+  "name": "თათული ჩავლეიშვილი"
+ },
+ "tatuli-jambazishvili.pdf": {
+  "name": "თათული ჯამბაზიშვილი"
+ },
+ "tekla-kuchava.pdf": {
+  "name": "თეკლა კუჭავა"
+ },
+ "tilda-turmanidze.pdf": {
+  "name": "თილდა თურმანიძე"
+ },
+ "toma-dalakishvili.pdf": {
+  "name": "თომა დალაქიშვილი"
+ },
+ "ioane-datiashvili.pdf": {
+  "name": "იოანე დათიაშვილი",
+  "title": "არ დააჭირო წითელ ღილაკს"
+ },
+ "kira-khurtsilava.pdf": {
+  "name": "კირა ხურცილავა"
+ },
+ "lasha-kapanadze.pdf": {
+  "name": "ლაშა კაპანაძე"
+ },
+ "liza-bochorishvili.pdf": {
+  "name": "ლიზა ბოჭორიშვილი"
+ },
+ "liza-tsagurishvili.pdf": {
+  "name": "ლიზა ცაგურიშვილი"
+ },
+ "lile-guledani.pdf": {
+  "name": "ლილე გულედანი"
+ },
+ "luka-isakadze.pdf": {
+  "name": "ლუკა ისაკაძე"
+ },
+ "luka-sichinava.pdf": {
+  "name": "ლუკა სიჭინავა"
+ },
+ "luka-jokhadze.pdf": {
+  "name": "ლუკა ჯოხაძე"
+ },
+ "maria-togonidze.pdf": {
+  "name": "მარია ტოგონიძე"
+ },
+ "maria-shulaia.pdf": {
+  "name": "მარია შულაია"
+ },
+ "mariam-tabuashvili.pdf": {
+  "name": "მარიამ თაბუაშვილი"
+ },
+ "mariam-sumbadze.pdf": {
+  "name": "მარიამ სუმბაძე"
+ },
+ "masho-khosruashvili.pdf": {
+  "name": "მაშო ხოსრუაშვილი"
+ },
+ "nika-khutsishvili.pdf": {
+  "name": "ნიკა ხუციშვილი"
+ },
+ "nikoloz-nikuradze.pdf": {
+  "name": "ნიკოლოზ ნიკურაძე"
+ },
+ "nikoloz-pruidze.pdf": {
+  "name": "ნიკოლოზ ფრუიძე"
+ },
+ "nikoloz-quparadze.pdf": {
+  "name": "ნიკოლოზ ყუფარაძე"
+ },
+ "ninia-kirvalidze.pdf": {
+  "name": "ნინია კირვალიძე"
+ },
+ "nino-vashadze.pdf": {
+  "name": "ნინო ვაშაძე",
+  "title": "ტექნიმია"
+ },
+ "rezi-mishveladze.pdf": {
+  "name": "რეზი მიშველაძე"
+ },
+ "sandro-gagnidze.pdf": {
+  "name": "სანდრო გაგნიძე"
+ },
+ "sandro-kuprashvili.pdf": {
+  "name": "სანდრო კუპრაშვილი"
+ },
+ "sandro-usanetashvili.pdf": {
+  "name": "სანდრო უსანეთაშვილი"
+ },
+ "sesili-gogiberidze.pdf": {
+  "name": "სესილი გოგიბერიძე"
+ },
+ "sesili-silagadze.pdf": {
+  "name": "სესილი სილაგაძე"
+ },
+ "sesilia-kikvadze.pdf": {
+  "name": "სესილია კიკვაძე"
+ },
+ "ketevan-popiashvili.pdf": {
+  "name": "ქეთევან პოპიაშვილი"
+ },
+ "natali-kishinski.pdf": {
+  "name": "ნატალი კიშინსკი"
+ }
 }
