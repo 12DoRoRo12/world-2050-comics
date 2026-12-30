@@ -105,6 +105,14 @@ window.COMICS = [
   "pages": 10
  },
  {
+  "id": "3b43a16c7f",
+  "name": "ანასტასია მშვენიერაძე",
+  "file": "comics/anastasia-mshvenieradze.pdf",
+  "group": "",
+  "thumb": "thumbs/3b43a16c7f.jpg",
+  "pages": 3
+ },
+ {
   "id": "8ef966ec1b",
   "name": "ანუკი კაკოვინი",
   "file": "comics/anuki-kakovini.pdf",
