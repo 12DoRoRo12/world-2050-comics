@@ -338,6 +338,14 @@ window.COMICS = [
   "pages": 10
  },
  {
+  "id": "a9932aa462",
+  "name": "ლუკა სარალიძე",
+  "file": "comics/saralidze-luka.pdf",
+  "group": "",
+  "thumb": "thumbs/a9932aa462.jpg",
+  "pages": 6
+ },
+ {
   "id": "44bbb01a98",
   "name": "ლუკა სიჭინავა",
   "file": "comics/luka-sichinava.pdf",
